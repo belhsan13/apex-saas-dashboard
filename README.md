@@ -1,4 +1,4 @@
-# apex-saas-dashboard
+# Apex SaaS Dashboard
 
 A high-end, light-themed SaaS analytical dashboard featuring custom interactive SVG charts, live activity feeds, resource monitors, and quick action modals.
 
