@@ -1,5 +1,5 @@
 {
-  "name": "apex-saas-dashboard",
+  "name": "aura-premium-cloud-engine",
   "private": true,
   "version": "0.1.0",
   "type": "module",
@@ -16,7 +16,7 @@
     "clsx": "^2.1.1",
     "tailwind-merge": "^2.5.5",
     "class-variance-authority": "^0.7.1",
-    "three": "^0.156.0"
+    "three": "^0.182.0"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.4",
